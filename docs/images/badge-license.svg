@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="25" viewBox="0 0 120 25">
+<rect width="120" height="25" rx="5" fill="#303941"/><path fill="#d1acff" d="M76 0H115q5 0 5 5v15q0 5 -5 5H76Z"/>
+<g font-family="DejaVu Sans, Arial, sans-serif"><text x="38.0" y="17" text-anchor="middle" font-size="13" fill="#edf3f7" font-weight="400">license</text>
+<text x="98.0" y="17" text-anchor="middle" font-size="13" fill="#0b1115" font-weight="700">MIT</text>
+</g></svg>

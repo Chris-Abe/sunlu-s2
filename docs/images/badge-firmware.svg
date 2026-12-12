@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="25" viewBox="0 0 176 25">
+<rect width="176" height="25" rx="5" fill="#303941"/><path fill="#c6f43d" d="M84 0H171q5 0 5 5v15q0 5 -5 5H84Z"/>
+<g font-family="DejaVu Sans, Arial, sans-serif"><text x="42.0" y="17" text-anchor="middle" font-size="13" fill="#edf3f7" font-weight="400">firmware</text>
+<text x="130.0" y="17" text-anchor="middle" font-size="13" fill="#0b1115" font-weight="700">1.2.0 RC</text>
+</g></svg>

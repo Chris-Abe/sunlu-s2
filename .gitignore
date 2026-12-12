@@ -1,0 +1,17 @@
+.DS_Store
+.pio/
+.vscode/
+__pycache__/
+*.py[cod]
+*.bak
+*.log
+*.sal
+*.bin
+!sn8_firmware/preserved_tail.bin
+!release-assets/*.bin
+local_secrets.h
+.env
+.env.*
+executor-readback.bin
+readbacks/
+evidence/

@@ -1,0 +1,18 @@
+[Unit]
+Description=SUNLU S2 standalone Moonraker agent
+Wants=network-online.target moonraker.service
+After=network-online.target moonraker.service
+
+[Service]
+Type=simple
+User=__SERVICE_USER__
+Group=__SERVICE_GROUP__
+WorkingDirectory=__INSTALL_ROOT__
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONPATH=__INSTALL_ROOT__
+ExecStart=/usr/bin/python3 -m moonraker_sunlu_s2.agent --config __CONFIG_PATH__
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

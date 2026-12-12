@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="25" viewBox="0 0 160 25">
+<rect width="160" height="25" rx="5" fill="#303941"/><path fill="#ffbb77" d="M60 0H155q5 0 5 5v15q0 5 -5 5H60Z"/>
+<g font-family="DejaVu Sans, Arial, sans-serif"><text x="30.0" y="17" text-anchor="middle" font-size="13" fill="#edf3f7" font-weight="400">build</text>
+<text x="110.0" y="17" text-anchor="middle" font-size="13" fill="#0b1115" font-weight="700">PlatformIO</text>
+</g></svg>

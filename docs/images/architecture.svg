@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="235" viewBox="0 0 1200 235" role="img">
+<title>Browser to ESP32-S3 to SN8F5703A</title>
+<rect width="1200" height="235" rx="16" fill="#0b1115"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#eef2f4"><text x="176" y="164" text-anchor="middle" font-size="26" fill="#edf3f7" font-weight="700">Web dashboard</text>
+<text x="176" y="199" text-anchor="middle" font-size="19" fill="#a8b7bf" font-weight="400">Programs and history</text>
+<g transform="translate(176 78)" stroke="#c6f43d" stroke-width="3" stroke-linecap="round" fill="none"><rect x="-54" y="-38" width="108" height="76" rx="8"/><path d="M-54 -18H54M-40 -28h2m10 0h2m10 0h2M-38 22l20 -14 15 6 22 -21 19 6"/></g><text x="600" y="164" text-anchor="middle" font-size="26" fill="#edf3f7" font-weight="700">ESP32-S3</text>
+<text x="600" y="199" text-anchor="middle" font-size="19" fill="#a8b7bf" font-weight="400">Timing and PI control</text>
+<g transform="translate(600 78)" stroke="#c6f43d" stroke-width="3" stroke-linecap="round" fill="none"><rect x="-56" y="-34" width="112" height="68" rx="6"/><path d="M-41 -20h27v40h-27zM20 17h1M10 6q10 -10 20 0M0 -5q20 -20 40 0M-40 -44v10m20 -10v10m20 -10v10m20 -10v10m20 -10v10M-40 44v-10m20 10v-10m20 10v-10m20 10v-10m20 10v-10"/></g><text x="1024" y="164" text-anchor="middle" font-size="26" fill="#edf3f7" font-weight="700">SN8F5703A</text>
+<text x="1024" y="199" text-anchor="middle" font-size="19" fill="#a8b7bf" font-weight="400">Sensors and outputs</text>
+<g transform="translate(1024 78)" stroke="#c6f43d" stroke-width="3" stroke-linecap="round" fill="none"><rect x="-33" y="-33" width="66" height="66" rx="6"/><circle cx="-19" cy="-19" r="3"/><path transform="rotate(0)" d="M-21 -45v12m14 -12v12m14 -12v12m14 -12v12"/><path transform="rotate(90)" d="M-21 -45v12m14 -12v12m14 -12v12m14 -12v12"/><path transform="rotate(180)" d="M-21 -45v12m14 -12v12m14 -12v12m14 -12v12"/><path transform="rotate(270)" d="M-21 -45v12m14 -12v12m14 -12v12m14 -12v12"/></g><text x="388" y="64" text-anchor="middle" font-size="19" fill="#75d9fa" font-weight="400">HTTP / SSE</text>
+<path d="M288 83h200m-10 -8l10 8 -10 8m-180 -16l-10 8 10 8" stroke="#a8b7bf" stroke-width="2.5" fill="none"/><text x="812" y="64" text-anchor="middle" font-size="19" fill="#75d9fa" font-weight="400">50 Hz SPI</text>
+<path d="M712 83h200m-10 -8l10 8 -10 8m-180 -16l-10 8 10 8" stroke="#a8b7bf" stroke-width="2.5" fill="none"/></g>
+</svg>

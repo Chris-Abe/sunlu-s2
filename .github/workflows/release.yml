@@ -1,0 +1,33 @@
+name: Release firmware
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  checks:
+    uses: ./.github/workflows/ci.yml
+    permissions:
+      contents: read
+  release:
+    needs: checks
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: firmware
+          path: release-assets
+      - name: Check release tag
+        run: python3 release-assets/verify.py "$GITHUB_REF_NAME"
+      - name: Create GitHub release draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: >-
+          gh release create "$GITHUB_REF_NAME" release-assets/*.bin release-assets/SHA256SUMS
+          --draft --verify-tag
+          --title "$GITHUB_REF_NAME"
+          --notes-file RELEASE_NOTES.md

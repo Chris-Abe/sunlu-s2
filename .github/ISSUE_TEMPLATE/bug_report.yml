@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible firmware, Web UI, or integration problem
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove API tokens, passwords, and private network details before posting.
+  - type: input
+    id: board
+    attributes:
+      label: Board and hardware revision
+      placeholder: SL-YF-2021004-V3.1, ESP32-S3 board, power converter
+    validations:
+      required: true
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version and SHA-256
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Observed behavior
+      description: Include exact steps, expected behavior, and whether heating was active.
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Add redacted status, black-box events, counters, and relevant logs.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety confirmation
+      options:
+        - label: I disconnected appliance power if the problem may affect heater safety.
+          required: true

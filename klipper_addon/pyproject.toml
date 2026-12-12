@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moonraker-sunlu-s2"
+version = "0.6.1"
+description = "Standalone full-control Moonraker agent for the SUNLU S2 controller"
+requires-python = ">=3.9"
+authors = [{name = "SUNLU S2 controller contributors"}]
+dependencies = []
+
+[project.scripts]
+moonraker-sunlu-s2 = "moonraker_sunlu_s2.agent:main"
+
+[tool.setuptools.packages.find]
+include = ["moonraker_sunlu_s2*"]
